@@ -6,7 +6,6 @@ from live_translate import build_live_translate_html
 # Page config
 st.set_page_config(
     page_title="Penerjemah Indonesia ⇄ Bahasa Galela",
-    page_icon="🌋",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -282,18 +281,13 @@ with st.sidebar:
         "dan budayanya tetap dapat dipelajari oleh generasi mendatang."
         )
 
-    st.markdown(
-        '<div class="sidebar-footer">Made with 💙 di Maluku Utara 🌴</div>',
-        unsafe_allow_html=True,
-    )
-
 # Banner
 st.markdown("""
 <div class="banner">
-    <div class="banner-title">🌋 Penerjemah Indonesia ⇄ Bahasa Galela</div>
+    <div class="banner-title"> Penerjemah Indonesia ⇄ Bahasa Galela</div>
     <div class="banner-sub">Maluku Utara • Galela • Halmahera</div>
     <div class="banner-method">Dibangun dengan metode <b>Rule-Based Machine Translation (RBMT)</b></div>
-    <div class="banner-emojis">🌴 🏝️ 🌋</div>
+    <div class="banner-emojis"></div>
 </div>
 """, unsafe_allow_html=True)
 
